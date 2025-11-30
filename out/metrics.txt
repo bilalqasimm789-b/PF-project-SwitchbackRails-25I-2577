@@ -1,0 +1,3 @@
+Total Ticks: 23
+Arrived: 1
+Crashed: 0
